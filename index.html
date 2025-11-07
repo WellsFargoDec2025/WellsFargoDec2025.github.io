@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wellsfargo — Demo Website</title>
+  <meta name="description" content="Simple demo website template styled for Wellsfargo (for educational purposes only)." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Wellsfargo demo home">Wellsfargo <span class="muted">Demo</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list" hidden>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn" href="https://www.wellsfargo.com" target="_blank" rel="noopener noreferrer">Customer Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Welcome to Wellsfargo — Demo</h1>
+        <p class="lead">A simple, responsive demo website template created for educational purposes. Not affiliated with Wells Fargo.</p>
+        <p>
+          <a class="btn primary" href="https://www.wellsfargo.com" target="_blank" rel="noopener noreferrer">Go to official site</a>
+          <a class="btn outline" href="#services">Explore services</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="container section">
+      <h2>Our Services</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Personal Banking</h3>
+          <p>Checking and savings accounts, debit cards, and online banking solutions to fit everyday needs.</p>
+        </article>
+        <article class="card">
+          <h3>Business Banking</h3>
+          <p>Business accounts, lending, merchant services, and cash management tools for companies of all sizes.</p>
+        </article>
+        <article class="card">
+          <h3>Loans & Mortgages</h3>
+          <p>Home loans, personal loans, and refinancing options with guidance through the application process.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container section alt">
+      <h2>About This Demo</h2>
+      <p>This is a minimal static website template built as an example. It is intentionally lightweight, accessible, and easy to customize.</p>
+      <ul>
+        <li>Responsive layout</li>
+        <li>Simple navigation with accessible menu</li>
+        <li>No real login forms or data collection — safe for demos</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p>For real account access or banking support, always use the official website or contact official support channels.</p>
+      <address>
+        Demo Headquarters<br />
+        123 Example Lane<br />
+        City, State ZIP<br />
+        <a href="mailto:info@example.com">info@example.com</a>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Wellsfargo — Demo template. This site is for educational purposes only and is not affiliated with or endorsed by Wells Fargo & Company.</p>
+      <p><a href="https://www.wellsfargo.com" target="_blank" rel="noopener noreferrer">Official Wells Fargo website</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
